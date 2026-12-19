@@ -9,56 +9,68 @@ bigrams only (no spaces/whitespace), which prevents word-boundary
 consonants from being inflated.
 """
 
+import math
 import os
 import time
-from typing import Dict, List, Set, Tuple
+from typing import Dict, List, Optional, Set, Tuple
 
 import numpy as np
 from scipy.sparse import coo_matrix
 
-from utils import get_language_data, load_languages
+from utils import get_language_data, load_languages, parse_weighted_words
 
 
 def create_frequency_matrix(
     text: str,
+    max_words: Optional[int] = None,
 ) -> Tuple[np.ndarray, Dict[str, int]]:
     """
     Build a symmetric adjacency matrix from within-word character bigrams.
 
-    Only counts bigrams between alphabetic characters within the same word.
-    Self-adjacencies (e.g. 'aa') are excluded.
+    Parses both raw text and 'word@count' frequency lists, weighting each
+    bigram by log1p(count). Self-adjacencies (e.g. 'aa') are excluded.
     """
-    words = text.lower().split()
+    weighted = parse_weighted_words(text)
+    if max_words is not None:
+        weighted = weighted[:max_words]
+    return create_frequency_matrix_from_weighted(weighted)
+
+
+def create_frequency_matrix_from_weighted(
+    weighted_words: List[Tuple[str, int]],
+) -> Tuple[np.ndarray, Dict[str, int]]:
+    """Build a symmetric bigram adjacency matrix from (word, count) pairs."""
     all_chars: Set[str] = set()
-    for word in words:
-        for ch in word:
-            if ch.isalpha():
-                all_chars.add(ch)
+    for word, _ in weighted_words:
+        all_chars.update(word)
 
     unique_chars = sorted(all_chars)
     char_to_index = {ch: i for i, ch in enumerate(unique_chars)}
     size = len(unique_chars)
 
     if size < 2:
-        return np.zeros((size, size), dtype=int), char_to_index
+        return np.zeros((size, size), dtype=float), char_to_index
 
     left_indices: List[int] = []
     right_indices: List[int] = []
-    for word in words:
-        alpha = [ch for ch in word if ch.isalpha()]
-        for i in range(len(alpha) - 1):
-            a, b = char_to_index[alpha[i]], char_to_index[alpha[i + 1]]
+    weights: List[float] = []
+    for word, count in weighted_words:
+        w = math.log1p(count)
+        for i in range(len(word) - 1):
+            a, b = char_to_index[word[i]], char_to_index[word[i + 1]]
             if a != b:
                 left_indices.append(a)
                 right_indices.append(b)
+                weights.append(w)
 
     if not left_indices:
-        return np.zeros((size, size), dtype=int), char_to_index
+        return np.zeros((size, size), dtype=float), char_to_index
 
-    data = np.ones(len(left_indices), dtype=int)
-    row = np.array(left_indices)
-    col = np.array(right_indices)
-    adj = coo_matrix((data, (row, col)), shape=(size, size))
+    adj = coo_matrix(
+        (weights, (left_indices, right_indices)),
+        shape=(size, size),
+        dtype=float,
+    )
     adj = adj + adj.T
     return adj.toarray(), char_to_index
 
@@ -89,9 +101,10 @@ def classify_vowels(
         adjusted_sums[max_idx] = remaining_sums[max_idx]
 
         if remaining_sums[max_idx] <= 0:
-            # All remaining characters are consonants
+            # All remaining characters are consonants; record their actual scores
             for i in range(num_chars):
                 if remaining_sums[i] != -np.inf:
+                    adjusted_sums[i] = remaining_sums[i]
                     consonants.append(index_to_char[i])
             break
 
@@ -144,6 +157,8 @@ def run(
     language_code: str,
     language_name: str,
     test_folder: str,
+    plot: bool = False,
+    max_words: Optional[int] = None,
 ) -> str:
     """Run Sukhotin's algorithm for a single language and return formatted results."""
     lines = [f"\nProcessing language: {language_name} ({language_code})"]
@@ -155,29 +170,35 @@ def run(
 
     start_time = time.perf_counter()
 
-    matrix, char_to_index = create_frequency_matrix(text)
+    matrix, char_to_index = create_frequency_matrix(text, max_words=max_words)
+    if not char_to_index:
+        lines.append(f"No alphabetic characters found in {language_name}.")
+        return "\n".join(lines)
+
     sums = matrix.sum(axis=1)
     index_to_char = {idx: ch for ch, idx in char_to_index.items()}
 
     vowels, consonants, adjusted_sums = classify_vowels(
         sums, matrix, index_to_char
     )
+    elapsed = time.perf_counter() - start_time
 
-    visualize_classification_scores(
-        adjusted_sums, index_to_char, vowels, language_name, "visualizations"
-    )
+    if plot:
+        visualize_classification_scores(
+            adjusted_sums, index_to_char, vowels, language_name, "visualizations"
+        )
 
     # Filter whitespace-only characters and sort
     vowels = sorted(v for v in vowels if v.strip())
     consonants = sorted(c for c in consonants if c.strip())
 
-    elapsed = time.perf_counter() - start_time
     lines.append(f"Vowels in {language_name}: {', '.join(vowels)}")
     lines.append(f"Consonants in {language_name}: {', '.join(consonants)}")
     lines.append(f"Execution time: {elapsed:.4f} seconds")
-    lines.append(
-        f"Visualization saved as: visualizations/{language_name}_scores.png"
-    )
+    if plot:
+        lines.append(
+            f"Visualization saved as: visualizations/{language_name}_scores.png"
+        )
     return "\n".join(lines)
 
 
@@ -189,7 +210,9 @@ if __name__ == "__main__":
     with open(output_filename, "w", encoding="utf-8") as f:
         results: List[str] = []
         for _, row in lang_df.iterrows():
-            results.append(run(row["code"], row["language"], test_folder))
+            results.append(
+                run(row["code"], row["language"], test_folder, plot=True)
+            )
         f.write("\n".join(results))
 
     print(f"Processing complete. Results saved to {output_filename}")

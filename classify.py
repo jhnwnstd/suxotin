@@ -2,28 +2,23 @@
 Combined vowel/consonant classifier — the ideal algorithm.
 
 Ensembles two complementary approaches:
-  1. SVD spectral decomposition (high precision)
-  2. Sukhotin's adjacency algorithm (high recall, alpha-only bigrams)
+  1. SVD spectral decomposition (high precision, log1p-weighted p-frames)
+  2. Sukhotin's adjacency algorithm (high recall, log1p-weighted alpha bigrams)
   3. Unicode accent propagation (catches diacritical vowel variants)
-
-Micro F1 = 0.965 across 32 well-studied languages (vs 0.942 SVD-only,
-0.919 Suxotin-only).
 """
 
 import os
-import unicodedata
 from collections import Counter
 from typing import Optional, Set, Tuple
 
 from algorithm1 import algorithm1
-from suxotin import classify_vowels, create_frequency_matrix
-from utils import get_language_data, load_languages, preprocess_text
-
-
-def get_base_char(ch: str) -> str:
-    """Strip combining diacritical marks to get the base character."""
-    nfkd = unicodedata.normalize("NFKD", ch)
-    return "".join(c for c in nfkd if not unicodedata.combining(c))
+from suxotin import classify_vowels, create_frequency_matrix_from_weighted
+from utils import (
+    get_base_char,
+    get_language_data,
+    load_languages,
+    parse_weighted_words,
+)
 
 
 def classify(
@@ -31,60 +26,74 @@ def classify(
     max_words: Optional[int] = None,
 ) -> Tuple[Set[str], Set[str]]:
     """
-    Classify letters in text as vowels or consonants.
+    Classify letters in text (or 'word@count' frequency lists) as vowels
+    or consonants.
 
     Strategy:
-      - SVD provides the primary classification (best precision).
-      - Sukhotin (alpha-only bigrams) provides a secondary signal.
-      - Characters classified as vowels by both algorithms are accepted.
-      - SVD-only vowels are accepted if sufficiently frequent (>0.1% of text).
-      - Accent propagation: if a base letter (e.g. 'a') is a vowel, all its
-        accented variants (à, á, â, ã, ä, å) present in the text are too.
+      - Parse word/count pairs once and apply max_words consistently to SVD,
+        Sukhotin, and token-frequency statistics.
+      - Orient SVD clusters using mean NFKD-base-grouped token frequency
+        (rather than blindly trusting Sukhotin when they disagree).
+      - Accept letters agreed on by both algorithms.
+      - Accept SVD-only vowels if sufficiently frequent (>0.1% of tokens).
+      - Accept Sukhotin-only vowels if at least as frequent as the most
+        frequent agreed-upon vowel.
+      - Propagate vowel status to accented variants via Unicode NFKD
+        decomposition.
 
-    Returns (vowels, consonants) as sorted sets.
+    Returns (vowels, consonants) as sets.
     """
-    # --- SVD classification ---
-    corpus = preprocess_text(text)
-    if not corpus:
+    weighted = parse_weighted_words(text)
+    if max_words is not None:
+        weighted = weighted[:max_words]
+    if not weighted:
         return set(), set()
-    svd_vowels, svd_consonants = algorithm1(corpus, max_words)
+
+    corpus = [word for word, _ in weighted]
+    weights = [count for _, count in weighted]
+
+    # --- Token frequency counts (NFKD base-grouped for orientation) ---
+    freq: Counter[str] = Counter()
+    base_freq: Counter[str] = Counter()
+    for word, count in weighted:
+        for ch in word:
+            freq[ch] += count
+            base_freq[get_base_char(ch)] += count
+    total = sum(freq.values())
+
+    # --- SVD classification ---
+    svd_vowels, svd_consonants = algorithm1(corpus, weights=weights)
     svd_v = set(svd_vowels)
     all_chars = svd_v | set(svd_consonants)
+    svd_c = all_chars - svd_v
 
-    # --- Sukhotin classification (alpha-only bigrams) ---
-    matrix, char_to_index = create_frequency_matrix(text)
+    # --- Sukhotin classification (log1p-weighted alpha-only bigrams) ---
+    matrix, char_to_index = create_frequency_matrix_from_weighted(weighted)
     sums = matrix.sum(axis=1)
     index_to_char = {idx: ch for ch, idx in char_to_index.items()}
     sux_vowels_list, _, _ = classify_vowels(sums, matrix, index_to_char)
-    sux_v = set(v for v in sux_vowels_list if v.strip())
+    sux_v = {v for v in sux_vowels_list if v.strip()}
 
-    # --- Detect and correct SVD label flip ---
-    # Suxotin's orientation is grounded in adjacency sums (positive = vowel),
-    # so use it as reference. If SVD's vowels overlap more with Suxotin's
-    # consonants than its vowels, the SVD labels are flipped.
-    svd_c = all_chars - svd_v
-    sux_c = set(ch for ch in (all_chars - sux_v) if ch.strip())
-    svd_v_agrees = len(svd_v & sux_v)
-    svd_v_disagrees = len(svd_v & sux_c)
-    if svd_v_disagrees > svd_v_agrees:
-        svd_v, svd_c = svd_c, svd_v
+    # --- Verify SVD cluster orientation via base-grouped token frequency ---
+    # Using NFKD base forms prevents tonal/diacritic variants (e.g. Vietnamese)
+    # from fragmenting vowel frequency, and avoids blindly adopting a flipped
+    # Sukhotin orientation (e.g. unweighted Bisa).
+    if svd_v and svd_c:
+        mean_v = sum(base_freq[get_base_char(ch)] for ch in svd_v) / len(svd_v)
+        mean_c = sum(base_freq[get_base_char(ch)] for ch in svd_c) / len(svd_c)
+        if mean_c > mean_v:
+            svd_v, svd_c = svd_c, svd_v
 
     # --- Ensemble: SVD primary, Suxotin confirms ---
-    # Core vowels: agreed by both
     core_vowels = svd_v & sux_v
 
-    freq = Counter(ch for ch in text.lower() if ch.isalpha())
-    total = sum(freq.values())
-
-    # Accept SVD-only vowels if they appear frequently enough
+    # Accept SVD-only vowels if they appear frequently enough (by token count)
     for ch in svd_v - sux_v:
         if total > 0 and freq.get(ch, 0) / total > 0.001:
             core_vowels.add(ch)
 
     # Accept Suxotin-only vowels if they are at least as frequent as the
-    # most frequent agreed-upon vowel. This catches cases where SVD
-    # misassigns a very frequent vowel (e.g. 'a' in Ipili) without
-    # pulling in moderately frequent consonants.
+    # most frequent agreed-upon vowel.
     if core_vowels:
         max_vowel_freq = max(freq.get(ch, 0) for ch in core_vowels)
         for ch in sux_v - svd_v:

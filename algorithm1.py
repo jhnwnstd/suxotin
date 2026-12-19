@@ -5,12 +5,20 @@ Based on: Thaine & Penn (2017), "Vowel and Consonant Classification
 through Spectral Decomposition".
 """
 
+import math
 import os
-from typing import List, Optional, Tuple
+from collections import Counter
+from typing import List, Optional, Sequence, Tuple
 
 import numpy as np
+from scipy.sparse import coo_matrix
 
-from utils import get_language_data, load_languages, preprocess_text
+from utils import (
+    get_base_char,
+    get_language_data,
+    load_languages,
+    parse_weighted_words,
+)
 
 
 def vowel_consonant_classification(
@@ -21,68 +29,116 @@ def vowel_consonant_classification(
     """
     Classify letters by the sign of the second right singular vector.
 
-    Uses the most frequent letter to orient the clusters: the cluster
-    containing it is labeled vowels (the most frequent letter is usually
-    a vowel across languages). Cluster size is used as a tiebreaker.
+    Letters with V1[idx] >= 0 go into the positive cluster so no character is
+    silently dropped at exact zero. Orients clusters by mean NFKD-base-grouped
+    token frequency (higher = vowels), avoiding frequency fragmentation on
+    diacritic/tone-heavy orthographies. Cluster size (smaller = vowels) breaks
+    exact ties.
     """
     V1 = V[:, 1]
-    most_freq_letter = letters[int(np.argmax(letters_count))]
-
-    cluster_pos = [letter for idx, letter in enumerate(letters) if V1[idx] > 0]
-    cluster_neg = [letter for idx, letter in enumerate(letters) if V1[idx] < 0]
+    cluster_pos = [
+        letter for idx, letter in enumerate(letters) if V1[idx] >= 0
+    ]
+    cluster_neg = [
+        letter for idx, letter in enumerate(letters) if V1[idx] < 0
+    ]
 
     if not cluster_pos or not cluster_neg:
         return cluster_pos, cluster_neg
 
-    # Primary: cluster containing the most frequent letter = vowels
-    if most_freq_letter in cluster_pos:
+    base_counts: Counter[str] = Counter()
+    for letter, count in zip(letters, letters_count):
+        base_counts[get_base_char(letter)] += float(count)
+
+    mean_pos = float(
+        np.mean([base_counts[get_base_char(ch)] for ch in cluster_pos])
+    )
+    mean_neg = float(
+        np.mean([base_counts[get_base_char(ch)] for ch in cluster_neg])
+    )
+
+    if mean_pos > mean_neg:
+        return cluster_pos, cluster_neg
+    if mean_neg > mean_pos:
+        return cluster_neg, cluster_pos
+
+    # Tiebreaker: smaller cluster is labeled vowels
+    if len(cluster_pos) <= len(cluster_neg):
         return cluster_pos, cluster_neg
     return cluster_neg, cluster_pos
 
 
 def algorithm1(
-    corpus: List[str], max_words: Optional[int] = None
+    corpus: List[str],
+    max_words: Optional[int] = None,
+    weights: Optional[Sequence[float]] = None,
 ) -> Tuple[List[str], List[str]]:
     """
     Classify letters via spectral decomposition of a letter-by-p-frame matrix.
 
-    Builds a binary matrix A where rows are unique p-frames (trigram contexts)
-    and columns are letters. SVD of A separates vowels from consonants via the
-    second right singular vector.
+    Builds a sparse matrix A where rows are unique p-frames (trigram contexts)
+    and columns are letters, weighted by log1p(token_count) when weights are
+    supplied. Computes right singular vectors via eigendecomposition of the
+    small Gram matrix A.T @ A (equivalent to SVD of A, much faster/smaller).
     """
     if max_words is not None:
         corpus = corpus[:max_words]
+        if weights is not None:
+            weights = weights[:max_words]
+
+    if not corpus:
+        return [], []
+
+    if weights is None:
+        word_weights = [1.0] * len(corpus)
+    else:
+        if len(weights) != len(corpus):
+            raise ValueError("weights must have the same length as corpus")
+        word_weights = [float(w) for w in weights]
 
     letters = sorted(set("".join(corpus)))
     num_letters = len(letters)
+    if num_letters < 2:
+        return letters, []
+
     letter_to_index = {letter: idx for idx, letter in enumerate(letters)}
-    letters_count = np.zeros(num_letters, dtype=int)
+    letters_count = np.zeros(num_letters, dtype=float)
 
     p_frame_indices: dict[tuple[str, str, str], int] = {}
-    A_entries: List[Tuple[int, int]] = []
+    agg_counts: dict[Tuple[int, int], float] = {}
 
-    for word in corpus:
+    for word, weight in zip(corpus, word_weights):
+        if weight <= 0:
+            continue
         padded = f" {word} "
         for i in range(1, len(padded) - 1):
             p_frame = (padded[i - 1], "*", padded[i + 1])
-            if p_frame not in p_frame_indices:
-                p_frame_indices[p_frame] = len(p_frame_indices)
+            p_idx = p_frame_indices.get(p_frame)
+            if p_idx is None:
+                p_idx = len(p_frame_indices)
+                p_frame_indices[p_frame] = p_idx
 
             letter_idx = letter_to_index.get(padded[i])
             if letter_idx is not None:
-                letters_count[letter_idx] += 1
-                A_entries.append((p_frame_indices[p_frame], letter_idx))
+                letters_count[letter_idx] += weight
+                key = (p_idx, letter_idx)
+                agg_counts[key] = agg_counts.get(key, 0.0) + weight
 
-    if not A_entries:
+    if not agg_counts:
         return [], []
 
+    rows, cols, vals = zip(
+        *((r, c, math.log1p(v)) for (r, c), v in agg_counts.items())
+    )
     num_p_frames = len(p_frame_indices)
-    A = np.zeros((num_p_frames, num_letters), dtype=float)
-    rows, cols = zip(*A_entries)
-    A[rows, cols] = 1
+    A = coo_matrix(
+        (vals, (rows, cols)), shape=(num_p_frames, num_letters), dtype=float
+    ).tocsr()
 
-    _, _, Vt = np.linalg.svd(A, full_matrices=False)
-    V = Vt.T
+    # Right singular vectors of A = eigenvectors of A.T @ A (descending order)
+    gram = (A.T @ A).toarray()
+    _, eigvecs = np.linalg.eigh(gram)
+    V = eigvecs[:, ::-1]
 
     return vowel_consonant_classification(V, letters, letters_count)
 
@@ -101,12 +157,14 @@ def run(
         lines.append(f"Error: No text data available for {language_name}")
         return "\n".join(lines)
 
-    corpus = preprocess_text(text)
-    if not corpus:
+    weighted = parse_weighted_words(text)
+    if not weighted:
         lines.append(f"No valid words found in {language_name}. Skipping.")
         return "\n".join(lines)
 
-    vowels, consonants = algorithm1(corpus, max_words)
+    corpus = [w for w, _ in weighted]
+    weights = [c for _, c in weighted]
+    vowels, consonants = algorithm1(corpus, max_words, weights=weights)
     if not vowels and not consonants:
         lines.append(f"No vowels or consonants identified in {language_name}.")
         return "\n".join(lines)

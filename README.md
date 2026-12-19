@@ -1,25 +1,23 @@
 # Vowel Identification Algorithms
 
-Unsupervised, language-agnostic classification of letters as vowels or consonants from raw text. No linguistic priors — purely statistical. Tested on 502 languages.
+Unsupervised, language-agnostic classification of letters as vowels or consonants from raw text or `word@count` frequency lists. No linguistic priors — purely statistical. Tested on 503 languages.
 
 ## Algorithms
 
-| Script | Method | F1 |
+| Script | Method | F1 (40 langs) |
 |---|---|---|
-| `classify.py` | Ensemble of SVD + Sukhotin + accent propagation | **0.965** |
-| `algorithm1.py` | SVD spectral decomposition ([Thaine & Penn 2017](https://aclanthology.org/W17-4109/)) | 0.942 |
-| `suxotin.py` | Sukhotin's adjacency algorithm (1962) | 0.919 |
+| `classify.py` | Ensemble of SVD + Sukhotin + accent propagation | **0.959** |
+| `algorithm1.py` | SVD spectral decomposition ([Thaine & Penn 2017](https://aclanthology.org/W17-4109/)) | 0.948 |
+| `suxotin.py` | Sukhotin's adjacency algorithm (1962) | 0.861 |
 
-**`classify.py`** is the recommended entry point. It uses SVD as the primary classifier, Sukhotin to detect and correct SVD label flips, and Unicode decomposition to propagate vowel status to accented variants.
+**`classify.py`** is the recommended entry point. It parses `word@count` weights with `log1p(count)` scaling, uses SVD (via eigendecomposition of `A.T @ A`) as the primary classifier oriented by NFKD base-grouped mean token frequency, combines with weighted Sukhotin, and propagates vowel status to accented variants.
 
 ## Results
 
-Across 502 languages, the combined classifier:
-- Correctly identifies all 5 basic vowels in **85%** of languages
-- Corrects **20** SVD label-flip errors using Sukhotin's orientation
-- Adds accent-propagated vowels in **140** languages
-- Filters out Suxotin false positives in **270** languages
-- Achieves perfect F1 on English, German, Spanish, Finnish, Portuguese, Czech, Polish, Indonesian, Latin, Estonian, and 10+ others
+Across all 503 languages (475 Latin, 27 Cyrillic, 1 Greek):
+- **0** languages have all of `a, e, i, o, u` inverted into consonants (down from 8)
+- Identifies all 5 basic vowels in **94.4%** of languages containing them (**438/464**, or **87.1%** of all 503)
+- Micro F1 = **0.959** (P = 0.943, R = 0.976) on the expanded 40-language benchmark (including Cyrillic, Greek, Bisa, Vietnamese, Haitian Creole, Serbo-Croatian, and Slovak)
 
 ## Usage
 
@@ -28,36 +26,45 @@ pip install -r requirements.txt
 
 python classify.py            # recommended — writes classification_output.txt
 python algorithm1.py          # SVD only — writes algorithm1_output.txt
-python suxotin.py             # Sukhotin only — writes suxotin_algorithm_output.txt
+python suxotin.py             # Sukhotin only — writes suxotin_algorithm_output.txt + charts
 ```
 
-Evaluate against ground truth (32 languages):
+Evaluate against ground truth (40 languages):
 
 ```bash
 python -c "from classify import run; from evaluate import evaluate; evaluate(run)"
 ```
 
+Run unit tests:
+
+```bash
+python -m unittest -v test_project.py
+```
+
 ## How It Works
 
-**SVD** builds a binary matrix of letters vs. trigram contexts (p-frames), then uses the second right singular vector to split letters into two clusters. The cluster with higher mean frequency is labeled vowels.
+**SVD (`algorithm1.py`)** builds a sparse `log1p`-weighted matrix of trigram contexts (p-frames) vs. letters and computes right singular vectors via `eigh(A.T @ A)`. The second vector splits letters (`>= 0` vs. `< 0`), and clusters are oriented by mean NFKD base-grouped token frequency so tone/diacritic variants do not fragment vowel frequency.
 
-**Sukhotin's** builds a character adjacency matrix from within-word bigrams (excluding whitespace — critical for avoiding false positives). It iteratively selects the highest-sum character as a vowel and subtracts its adjacency contributions until no positive sums remain.
+**Sukhotin's (`suxotin.py`)** builds a `log1p`-weighted character adjacency matrix from within-word alphabetic bigrams. It iteratively selects the highest-sum character as a vowel and subtracts its adjacency contributions until no positive sums remain. Plotting is enabled via `plot=True` (`__main__` only).
 
-**Ensemble** runs both, uses Sukhotin to correct SVD when the two disagree on cluster orientation, then propagates vowel status to accented variants via Unicode NFKD decomposition.
+**Ensemble (`classify.py`)** runs both with consistent `max_words` slicing and token-frequency counts, verifies SVD orientation with base-grouped mean token frequency, filters disagreements using frequency thresholds, and propagates vowel status to accented variants via Unicode NFKD decomposition.
 
 ## Repository Structure
 
 ```
 classify.py          Combined classifier (recommended)
-algorithm1.py        SVD spectral decomposition
+algorithm1.py        SVD spectral decomposition (sparse Gram eigh)
 suxotin.py           Sukhotin's adjacency algorithm
-evaluate.py          Evaluation harness (32 languages with ground truth)
-utils.py             Shared I/O and preprocessing
-lang_code.csv        Language code → name mapping
-Test/data/           Text corpus per language (502 files)
+evaluate.py          Evaluation harness (40 languages with ground truth)
+test_project.py      Unit test suite
+utils.py             Shared I/O, word@count parsing, NFKD helper
+lang_code.csv        Language code → name mapping (503 languages)
+Test/data/           word@count corpus per language (503 files)
 visualizations/      Per-language classification score charts
 Literature/          Reference papers
 ```
+
+> **Corpus note:** `Test/data/slv` contains Slovak text mislabeled under the `slv` code; `evaluate.py` reflects this by evaluating `slv` against Slovak vowels.
 
 ## References
 

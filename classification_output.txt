@@ -12,16 +12,16 @@ Vowels in Achinese: a, e, i, o, u
 Consonants in Achinese: b, c, d, f, g, h, j, k, l, m, n, p, q, r, s, t, w, y, z
 
 Processing language: Achang (acn)
-Vowels in Achang: a, e, h, i, n, o, u, v
-Consonants in Achang: b, c, d, f, g, j, k, l, m, p, q, r, s, t, w, x, y, z
+Vowels in Achang: a, e, h, i, o, u, v
+Consonants in Achang: b, c, d, f, g, j, k, l, m, n, p, q, r, s, t, w, x, y, z
 
 Processing language: Achi Rabinal (acr)
 Vowels in Achi Rabinal: a, e, i, o, u, á, é, í, ó, ú
 Consonants in Achi Rabinal: b, c, d, f, g, h, j, k, l, m, n, p, q, r, s, t, v, w, x, y, z
 
 Processing language: Achuar-Shiwiar (acu)
-Vowels in Achuar-Shiwiar: a, e, i, o, u, á, é, í, ó, ú
-Consonants in Achuar-Shiwiar: b, c, d, f, g, h, j, k, l, m, n, p, q, r, s, t, v, w, x, y, z
+Vowels in Achuar-Shiwiar: a, e, g, i, o, u, á, é, í, ó, ú
+Consonants in Achuar-Shiwiar: b, c, d, f, h, j, k, l, m, n, p, q, r, s, t, v, w, x, y, z
 
 Processing language: Adele (ade)
 Vowels in Adele: a, e, i, o, u, à, â, ã, å, æ, è, ì, î, ò, ô, õ, ù, û, ü
@@ -52,8 +52,8 @@ Vowels in Awakateko: a, e, i, o, u, á, é, í, ó, ú
 Consonants in Awakateko: b, c, d, f, g, h, j, k, l, m, n, p, q, r, s, t, v, w, x, y, z
 
 Processing language: Aghul (agx)
-Vowels in Aghul: а, е, и, й, о, у, ю
-Consonants in Aghul: б, в, г, д, ж, з, к, л, м, н, п, р, с, т, ф, х, ц, ч, ш, ъ, ь, э, я, і
+Vowels in Aghul: а, е, ж, и, й, о, у, ю
+Consonants in Aghul: б, в, г, д, з, к, л, м, н, п, р, с, т, ф, х, ц, ч, ш, ъ, ь, э, я, і
 
 Processing language: Akha (ahk)
 Vowels in Akha: a, e, i, o, u
@@ -64,8 +64,8 @@ Vowels in Akawaio: a, e, i, o, u, ɨ, ʉ
 Consonants in Akawaio: k, m, n, p, r, s, t, w, y
 
 Processing language: Tosk Albanian (als)
-Vowels in Tosk Albanian: b, c, d, f, g, h, j, k, l, m, n, p, q, r, s, t, v, z
-Consonants in Tosk Albanian: a, e, i, o, u, x, y, é, ë
+Vowels in Tosk Albanian: a, e, i, o, u, y, é, ë
+Consonants in Tosk Albanian: b, c, d, f, g, h, j, k, l, m, n, p, q, r, s, t, v, x, z
 
 Processing language: Guerrero Amuzgo (amu)
 Vowels in Guerrero Amuzgo: a, e, i, o, u, á, â, é, ê, í, î, ó, ú
@@ -73,7 +73,7 @@ Consonants in Guerrero Amuzgo: b, c, d, f, g, h, j, k, l, m, n, p, q, r, s, t, v
 
 Processing language: Obolo (ann)
 Vowels in Obolo: a, e, i, o, u, â, è, ê, ì, î, ò, ô, ù
-Consonants in Obolo: b, d, f, g, h, j, k, l, m, n, p, r, s, t, w, y
+Consonants in Obolo: b, c, d, f, g, h, j, k, l, m, n, p, r, s, t, w, y
 
 Processing language: Denya (anv)
 Vowels in Denya: a, e, i, o, u, ɔ, ɛ
@@ -88,8 +88,8 @@ Vowels in Avaric: а, е, и, й, о, у, э, ё
 Consonants in Avaric: б, в, г, д, ж, з, к, л, м, н, п, р, с, т, ф, х, ц, ч, ш, щ, ъ, ь, ю, я, і
 
 Processing language: Avokaya (avu)
-Vowels in Avokaya: á, â, ã, é, ê, í, î, ó, ô, õ, ú, û, ĩ, ũ
-Consonants in Avokaya: b, c, d, f, g, h, j, k, l, m, n, p, r, s, t, v, w, y, z
+Vowels in Avokaya: r, á, â, ã, é, ê, í, î, ó, ô, õ, ú, û, ĩ, ũ
+Consonants in Avokaya: b, c, d, f, g, h, j, k, l, m, n, p, s, t, v, w, y, z
 
 Processing language: Awa (Papua New Guinea) (awb)
 Vowels in Awa (Papua New Guinea): a, e, i, o, u, á, é, í, ó, ú
@@ -104,8 +104,8 @@ Vowels in Azerbaijani: a, e, i, o, u, ö, ü, ı, ә
 Consonants in Azerbaijani: b, c, d, f, g, h, j, k, l, m, n, p, q, r, s, t, v, x, y, z
 
 Processing language: Highland Puebla Nahuatl (azz)
-Vowels in Highland Puebla Nahuatl: a, e, i, o, á, é, í, ó
-Consonants in Highland Puebla Nahuatl: b, c, d, f, g, h, j, l, m, n, p, q, r, s, t, u, v, x, y, z, ñ, ú
+Vowels in Highland Puebla Nahuatl: a, e, i, o, z, á, é, í, ó
+Consonants in Highland Puebla Nahuatl: b, c, d, f, g, h, j, l, m, n, p, q, r, s, t, u, v, x, y, ñ, ú
 
 Processing language: Bambara (bam)
 Vowels in Bambara: a, e, i, o, u, ɔ, ɛ
@@ -117,7 +117,7 @@ Consonants in Balinese: b, c, d, g, h, j, k, l, m, n, p, r, s, t, w, y
 
 Processing language: Waimaha (bao)
 Vowels in Waimaha: a, e, i, o, u, á, ã, é, í, ó, õ, ú, ĩ, ũ, ʉ, ẽ
-Consonants in Waimaha: b, c, d, f, g, h, j, l, m, n, p, q, r, s, t, v, w, x, y, z, ñ
+Consonants in Waimaha: b, c, d, f, g, h, j, k, l, m, n, p, q, r, s, t, v, w, x, y, z, ñ
 
 Processing language: Vengo (bav)
 Vowels in Vengo: a, e, i, o, u, ɔ, ə, ɨ
@@ -136,8 +136,8 @@ Vowels in Bana: a, e, i, ə
 Consonants in Bana: b, c, d, f, g, h, j, k, l, m, n, p, r, s, t, v, w, y, z
 
 Processing language: Jur Modo (bex)
-Vowels in Jur Modo: a, e, i, k, o, u, å, ë, ï, ò, ó, ô, õ, ö
-Consonants in Jur Modo: b, c, d, g, h, j, l, m, n, p, r, s, t, w, y, z, ñ, ø
+Vowels in Jur Modo: a, e, i, o, u, å, ë, ï, ò, ó, ô, õ, ö
+Consonants in Jur Modo: b, c, d, g, h, j, k, l, m, n, p, r, s, t, w, y, z, ñ, ø
 
 Processing language: Bafut (bfd)
 Vowels in Bafut: a, e, i, o, u, ɔ, ə, ɛ, ɨ
@@ -148,8 +148,8 @@ Vowels in Bawm Chin: a, c, e, g, i, o, u, â, ê, î, û
 Consonants in Bawm Chin: b, d, f, h, j, k, l, m, n, p, r, s, t, v, w, z
 
 Processing language: Bisa (Burkina Faso) (bib)
-Vowels in Bisa (Burkina Faso): a, b, c, d, f, g, h, j, k, l, m, n, p, r, s, t, v, w, y, z
-Consonants in Bisa (Burkina Faso): e, i, o, u, ɔ, ə, ɛ, ɩ, ʋ
+Vowels in Bisa (Burkina Faso): a, e, i, o, u, ɔ, ə, ɛ, ɩ, ʋ
+Consonants in Bisa (Burkina Faso): b, c, d, f, g, h, j, k, l, m, n, p, r, s, t, v, w, y, z
 
 Processing language: Bimoba (bim)
 Vowels in Bimoba: a, c, e, i, o, u, ɔ
@@ -160,16 +160,16 @@ Vowels in Bislama: a, e, i, o, u
 Consonants in Bislama: b, d, f, g, h, j, k, l, m, n, p, r, s, t, v, w, y
 
 Processing language: Southern Birifor (biv)
-Vowels in Southern Birifor: a, e, i, o, u, ã, õ, ĩ, ũ, ɔ, ɛ, ɩ, ʋ
-Consonants in Southern Birifor: b, c, d, f, g, h, j, k, l, m, n, p, r, s, t, v, w, y
+Vowels in Southern Birifor: a, c, e, i, o, u, ã, õ, ĩ, ũ, ɔ, ɛ, ɩ, ʋ
+Consonants in Southern Birifor: b, d, f, g, h, j, k, l, m, n, p, r, s, t, v, w, y
 
 Processing language: Bukusu (bku)
 Vowels in Bukusu: a, i, o
 Consonants in Bukusu: b, d, f, g, h, k, l, m, n, p, r, s, t, w, y
 
 Processing language: Kuwaa (blh)
-Vowels in Kuwaa: a, e, g, i, o, u, à, á, è, é, ì, í, ò, ó, ù, ú, ǎ, ǐ, ǔ, ɔ, ɛ
-Consonants in Kuwaa: b, d, f, j, k, l, m, n, p, s, t, v, w, y
+Vowels in Kuwaa: a, d, e, g, i, n, o, u, w, à, á, è, é, ì, í, ò, ó, ù, ú, ǎ, ǐ, ǔ, ɔ, ɛ
+Consonants in Kuwaa: b, f, j, k, l, m, p, s, t, v, y
 
 Processing language: Balantak (blz)
 Vowels in Balantak: a, e, i, o, u
@@ -208,8 +208,8 @@ Vowels in Barasana-Eduria: a, e, i, o, u, á, ã, é, ó, õ, ú, ü
 Consonants in Barasana-Eduria: b, c, d, f, g, h, j, k, l, m, n, p, q, r, s, t, v, x, y, z, ñ
 
 Processing language: Akoose (bss)
-Vowels in Akoose: a, c, e, i, o, u, á, â, é, ê, í, î, ó, ô, ú, û, ā, ē, ě, ō, ǎ, ǐ, ǒ, ǔ, ɔ, ə, ɛ
-Consonants in Akoose: b, d, f, g, h, j, k, l, m, n, p, r, s, t, v, w, y, z
+Vowels in Akoose: a, c, e, i, n, o, u, á, â, é, ê, í, î, ó, ô, ú, û, ā, ē, ě, ō, ǎ, ǐ, ǒ, ǔ, ɔ, ə, ɛ
+Consonants in Akoose: b, d, f, g, h, j, k, l, m, p, r, s, t, v, w, y, z
 
 Processing language: Batak Dairi (btd)
 Vowels in Batak Dairi: a, e, i, o, u, è
@@ -308,8 +308,8 @@ Vowels in Czech: a, e, i, o, u, y, á, é, í, ó, ú, ě
 Consonants in Czech: b, c, d, f, g, h, j, k, l, m, n, p, r, s, t, v, x, z
 
 Processing language: Falam Chin (cfm)
-Vowels in Falam Chin: a, e, i, o, u, ò
-Consonants in Falam Chin: b, c, d, f, g, h, j, k, l, m, n, p, q, r, s, t, v, w, x, y, z
+Vowels in Falam Chin: a, e, g, i, o, u, ò
+Consonants in Falam Chin: b, c, d, f, h, j, k, l, m, n, p, q, r, s, t, v, w, x, y, z
 
 Processing language: Chamorro (cha)
 Vowels in Chamorro: a, e, i, o, u, á, â, é, ó, ü
@@ -328,12 +328,12 @@ Vowels in Quiotepec Chinantec: a, e, i, o, u, á, é, í, ó, ú, ɨ, ʉ
 Consonants in Quiotepec Chinantec: b, c, d, f, g, h, j, l, m, n, p, q, r, s, t, v, w, x, y, z, ñ
 
 Processing language: Chuvash (chv)
-Vowels in Chuvash: а, г, е, и, й, о, т, у, ы, ь, э, ю, я, ӑ, ӗ, ӳ
-Consonants in Chuvash: б, в, д, з, к, л, м, н, п, р, с, ф, х, ч, ш, ҫ
+Vowels in Chuvash: а, е, и, й, о, у, ы, ь, э, ю, я, ӑ, ӗ, ӳ
+Consonants in Chuvash: б, в, г, д, з, к, л, м, н, п, р, с, т, ф, х, ч, ш, щ, ҫ
 
 Processing language: Ozumacín Chinantec (chz)
 Vowels in Ozumacín Chinantec: a, e, i, o, u, á, ä, é, ë, í, ó, ú
-Consonants in Ozumacín Chinantec: b, c, d, f, g, h, j, k, l, m, n, p, q, r, s, t, v, w, x, y, z, ñ, ø, ɨ
+Consonants in Ozumacín Chinantec: b, c, d, f, g, h, j, k, l, m, n, p, q, r, s, t, v, w, x, y, z, ñ, ø, ɨ, ʉ
 
 Processing language: Cabécar (cjp)
 Vowels in Cabécar: a, e, i, o, u, à, á, ä, é, ë, í, ó, ö, ú
@@ -368,8 +368,8 @@ Vowels in Haka Chin: a, e, i, o, u
 Consonants in Haka Chin: b, c, d, f, g, h, j, k, l, m, n, p, r, s, t, v, w, y, z
 
 Processing language: Asháninka (cni)
-Vowels in Asháninka: a, e, h, i, o, q
-Consonants in Asháninka: c, j, m, n, p, r, s, t, v, y
+Vowels in Asháninka: a, e, h, i, o
+Consonants in Asháninka: c, j, m, n, p, q, r, s, t, u, v, y
 
 Processing language: Khumi Chin (cnk)
 Vowels in Khumi Chin: a, e, g, i, o, u
@@ -392,12 +392,12 @@ Vowels in Koreguaje: a, e, i, o, u, á, ã, é, í, ó, õ, ú, ũ
 Consonants in Koreguaje: b, c, d, f, g, h, j, k, l, m, n, p, q, r, s, t, v, x, y, z, ñ
 
 Processing language: Cofán (con)
-Vowels in Cofán: a, e, o, u, á, é, ó, ú
-Consonants in Cofán: b, c, d, f, g, h, i, j, l, m, n, p, q, r, s, t, v, x, y, z, í, ñ
+Vowels in Cofán: a, e, i, o, u, á, é, í, ó, ú
+Consonants in Cofán: b, c, d, f, g, h, j, l, m, n, p, q, r, s, t, v, x, y, z, ñ
 
 Processing language: Palantla Chinantec (cpa)
-Vowels in Palantla Chinantec: a, e, i, o, u, x, á, é, í, ó, ø, ú
-Consonants in Palantla Chinantec: b, c, d, f, g, h, j, k, l, m, n, p, q, r, s, t, v, y, z
+Vowels in Palantla Chinantec: a, e, i, o, u, á, é, í, ó, ø, ú
+Consonants in Palantla Chinantec: b, c, d, f, g, h, j, k, l, m, n, p, q, r, s, t, v, x, y, z
 
 Processing language: Crimean Tatar (crh)
 Vowels in Crimean Tatar: а, е, ж, и, й, о, у, ъ, ы, ь, э, ю, я, ё
@@ -436,8 +436,8 @@ Vowels in Kuwaataay: a, e, i, o, u, á, é, í, ó, ú
 Consonants in Kuwaataay: b, d, f, g, h, j, k, l, m, n, p, r, s, t, w, y, ñ
 
 Processing language: Dan (daf)
-Vowels in Dan: a, e, h, i, o, r, u
-Consonants in Dan: b, d, f, g, k, l, m, n, p, s, t, v, w, y, z
+Vowels in Dan: a, e, h, i, o, u
+Consonants in Dan: b, d, f, g, k, l, m, n, p, r, s, t, v, w, y, z
 
 Processing language: Danish (dan)
 Vowels in Danish: a, e, i, o, u, y, å, æ, ø
@@ -448,8 +448,8 @@ Vowels in Desano: a, e, i, o, r, u, á, ã, é, í, ó, õ, ú, ü, ĩ, ũ, ʉ, 
 Consonants in Desano: b, c, d, f, g, h, j, k, l, m, n, p, q, s, t, v, w, y, z, ñ
 
 Processing language: German (deu)
-Vowels in German: a, e, i, o, u, y, ä, ö, ü
-Consonants in German: b, c, d, f, g, h, j, k, l, m, n, p, q, r, s, t, v, w, x, z
+Vowels in German: a, c, e, i, o, u, y, ä, ö, ü
+Consonants in German: b, d, f, g, h, j, k, l, m, n, p, q, r, s, t, v, w, x, z
 
 Processing language: Northern Dagara (dgi)
 Vowels in Northern Dagara: a, e, i, o, u, à, á, ã, é, ì, í, ó, õ, ù, ú, ĩ, ũ, ɔ, ɛ, ɩ, ʋ, ẽ
@@ -472,8 +472,8 @@ Vowels in Eastern Maroon Creole: a, e, i, o, u, á
 Consonants in Eastern Maroon Creole: b, d, f, g, h, j, k, l, m, n, p, s, t, v, w, y, z
 
 Processing language: Dan (dnj)
-Vowels in Dan: a, c, e, h, i, o, r, u
-Consonants in Dan: b, d, f, g, k, l, m, n, p, s, t, v, w, y, z
+Vowels in Dan: a, c, e, h, i, o, u
+Consonants in Dan: b, d, f, g, k, l, m, n, p, r, s, t, v, w, y, z
 
 Processing language: Lukpa (dop)
 Vowels in Lukpa: a, e, i, o, u, á, é, ɔ, ə, ɛ, ɩ, ʋ
@@ -508,8 +508,8 @@ Vowels in Northern Emberá: a, e, i, o, u, á, ã, é, í, õ, ú, ĩ, ũ, ʌ, �
 Consonants in Northern Emberá: b, c, d, g, h, j, l, m, n, p, q, r, s, t, v, w, y, z
 
 Processing language: Markweeta (enb)
-Vowels in Markweeta: a, e, g, i, o, u, ā, ē, ō
-Consonants in Markweeta: k, l, m, n, p, r, s, t, w, y
+Vowels in Markweeta: a, g, i, o, u, ā, ē, ō
+Consonants in Markweeta: c, e, h, k, l, m, n, p, r, s, t, w, y
 
 Processing language: English (eng)
 Vowels in English: a, e, i, o, u
@@ -560,8 +560,8 @@ Vowels in Gagauz: а, е, и, й, о, у, ы, э, ӓ, ӧ, ӱ
 Consonants in Gagauz: б, в, г, д, з, к, л, м, н, п, р, с, т, ф, х, ц, ч, ш, ӂ
 
 Processing language: Northern Grebo (gbo)
-Vowels in Northern Grebo: a, b, c, d, f, h, j, k, l, m, n, p, s, t, w, y, à, ä, ï, ü, ǎ
-Consonants in Northern Grebo: e, g, i, o, u, è, ì, ò, ù, ě, ǐ, ǒ, ǔ, ɔ, ɛ
+Vowels in Northern Grebo: a, e, i, n, o, u, à, ä, è, ì, ï, ò, ù, ü, ě, ǎ, ǐ, ǒ, ǔ, ɔ, ɛ
+Consonants in Northern Grebo: b, c, d, f, g, h, j, k, l, m, p, s, t, w, y
 
 Processing language: Gude (gde)
 Vowels in Gude: a, i, u, ə
@@ -576,8 +576,8 @@ Vowels in Gilbertese: a, e, g, i, o, u
 Consonants in Gilbertese: b, h, k, m, n, r, s, t, v, w
 
 Processing language: Gokana (gkn)
-Vowels in Gokana: a, e, i, o, u
-Consonants in Gokana: b, d, f, g, k, l, m, n, p, s, t, v, y, z
+Vowels in Gokana: a, e, i, o, u, y
+Consonants in Gokana: b, d, f, g, k, l, m, n, p, s, t, v, z
 
 Processing language: Scottish Gaelic (gla)
 Vowels in Scottish Gaelic: a, e, h, i, o, u
@@ -660,8 +660,8 @@ Vowels in Haida: a, e, i, o, u
 Consonants in Haida: b, c, d, f, g, h, j, k, l, m, n, p, q, r, s, t, v, w, x, y, z
 
 Processing language: Hakka Chinese (hak)
-Vowels in Hakka Chinese: c, f, h, i, k, l, m, n, p, s, t, v, y
-Consonants in Hakka Chinese: a, e, g, o, u
+Vowels in Hakka Chinese: a, e, g, h, i, o, u
+Consonants in Hakka Chinese: c, f, k, l, m, n, p, s, t, v, y
 
 Processing language: Haitian Creole (hat)
 Vowels in Haitian Creole: a, e, i, o, è, ò
@@ -696,16 +696,16 @@ Vowels in Hanunoo: a, i, u
 Consonants in Hanunoo: b, d, g, h, k, l, m, n, p, r, s, t, w, y
 
 Processing language: Caribbean Hindustani (hns)
-Vowels in Caribbean Hindustani: a, e, o, ɔ, ɛ
-Consonants in Caribbean Hindustani: b, d, f, g, h, i, j, k, l, m, n, p, r, s, t, u, w, y
+Vowels in Caribbean Hindustani: a, e, o, u, ɔ, ɛ
+Consonants in Caribbean Hindustani: b, d, f, g, h, i, j, k, l, m, n, p, r, s, t, w, y
 
 Processing language: Minica Huitoto (hto)
-Vowels in Minica Huitoto: a, e, i, o, u, á, é, í, ó, ú, ü, ɨ
-Consonants in Minica Huitoto: b, c, d, f, g, h, j, k, l, m, n, p, q, r, s, t, v, x, y, z, ñ
+Vowels in Minica Huitoto: a, e, i, o, á, é, í, ó, ú, ɨ
+Consonants in Minica Huitoto: b, c, d, f, g, h, j, k, l, m, n, p, q, r, s, t, u, v, x, y, z, ñ, ü
 
 Processing language: Huambisa (hub)
-Vowels in Huambisa: a, e, h, i, o, u, á, é, í, ó, ú
-Consonants in Huambisa: b, c, d, f, g, j, k, l, m, n, p, q, r, s, t, v, w, y, z
+Vowels in Huambisa: a, e, i, o, u, á, é, í, ó, ú
+Consonants in Huambisa: b, c, d, f, g, h, j, k, l, m, n, p, q, r, s, t, v, w, y, z
 
 Processing language: San Francisco Del Mar Huave (hue)
 Vowels in San Francisco Del Mar Huave: a, e, i, o, u, á, é, í, ó, ú, ü
@@ -728,8 +728,8 @@ Vowels in San Mateo Del Mar Huave: a, e, i, o, u, á, é, í, ó, ú, ü
 Consonants in San Mateo Del Mar Huave: b, c, d, f, g, h, j, l, m, n, p, q, r, s, t, v, w, x, y, z, ñ
 
 Processing language: Iban (iba)
-Vowels in Iban: a, e, i, o, u
-Consonants in Iban: b, c, d, g, h, j, k, l, m, n, p, r, s, t, v, w, y
+Vowels in Iban: a, c, e, i, o, u
+Consonants in Iban: b, d, g, h, j, k, l, m, n, p, r, s, t, v, w, y
 
 Processing language: Batad Ifugao (ifb)
 Vowels in Batad Ifugao: a, e, i, o, u
@@ -788,8 +788,8 @@ Vowels in Itawit: a, e, i, o, u
 Consonants in Itawit: b, c, d, f, g, h, j, k, l, m, n, p, r, s, t, v, w, x, y, z
 
 Processing language: Nebaj Ixil (ixi)
-Vowels in Nebaj Ixil: a, e, i, o, u, á, é, í, ó, ú
-Consonants in Nebaj Ixil: b, c, d, f, g, h, j, k, l, m, n, p, q, r, s, t, v, x, y, z
+Vowels in Nebaj Ixil: a, e, i, o, u, z, á, é, í, ó, ú
+Consonants in Nebaj Ixil: b, c, d, f, g, h, j, k, l, m, n, p, q, r, s, t, v, x, y
 
 Processing language: Ixil San Juan Cotzal (ixl)
 Vowels in Ixil San Juan Cotzal: a, e, i, o, u, á, é, í, ó, ú
@@ -848,8 +848,8 @@ Vowels in Kabiyè: a, e, i, o, u, ɔ, ɛ, ɩ, ʋ
 Consonants in Kabiyè: b, c, d, f, g, h, j, k, l, m, n, p, r, s, t, v, w, y, z
 
 Processing language: K'ekchi' (kek)
-Vowels in K'ekchi': a, e, i, o, u, á, é, í, ó, ú
-Consonants in K'ekchi': b, c, d, f, g, h, j, k, l, m, n, p, q, r, s, t, v, w, x, y, z
+Vowels in K'ekchi': a, e, i, o, u, z, á, é, í, ó, ú
+Consonants in K'ekchi': b, c, d, f, g, h, j, k, l, m, n, p, q, r, s, t, v, w, x, y
 
 Processing language: Kenyang (ken)
 Vowels in Kenyang: a, e, i, o, u, ɔ, ɛ, ɨ, ʉ
@@ -861,7 +861,7 @@ Consonants in West Kewa: b, d, f, g, h, j, k, l, m, n, p, r, s, t, v, w, y
 
 Processing language: Halh Mongolian (khk)
 Vowels in Halh Mongolian: а, е, и, й, о, у, ы, ь, э, ё, і, ӏ, ӧ, ӱ
-Consonants in Halh Mongolian: б, в, г, д, з, к, л, м, н, п, р, с, т, ф, х, ц, ч, ю, я, ғ, ң, ҷ
+Consonants in Halh Mongolian: б, в, г, д, з, к, л, м, н, п, р, с, т, ф, х, ц, ч, ш, ю, я, ғ, ң, ҷ
 
 Processing language: Q'anjob'al (kjb)
 Vowels in Q'anjob'al: a, e, i, o, u, á, é, í, ó, ú
@@ -876,7 +876,7 @@ Vowels in Kagulu: a, e, i, o, u
 Consonants in Kagulu: b, c, d, f, g, h, j, k, l, m, n, p, s, t, w, y
 
 Processing language: Kako (kkj)
-Vowels in Kako: a, e, i, o, u, à, á, ã, ä, è, ê, ë, ì, î, ó, õ, ù
+Vowels in Kako: a, e, i, o, u, à, á, ã, ä, è, ê, ë, ì, î, ï, ó, õ, ù
 Consonants in Kako: b, d, f, g, h, j, k, l, m, n, p, r, s, t, v, w, y, ñ
 
 Processing language: Konni (kma)
@@ -888,8 +888,8 @@ Vowels in Western Kanjobal: a, e, i, o, u, á, é, í, ó, ú
 Consonants in Western Kanjobal: b, c, d, f, g, h, j, k, l, m, n, p, q, r, s, t, v, w, x, y, z
 
 Processing language: Kuranko (knk)
-Vowels in Kuranko: a, c, e, i, o, u, ɔ, ɛ
-Consonants in Kuranko: b, d, f, g, h, k, l, m, n, p, r, s, t, w, y
+Vowels in Kuranko: a, e, i, o, u, ɔ, ɛ
+Consonants in Kuranko: b, c, d, f, g, h, k, l, m, n, p, r, s, t, w, y
 
 Processing language: Kono (Sierra Leone) (kno)
 Vowels in Kono (Sierra Leone): a, e, i, o, u, ɔ, ɛ
@@ -916,8 +916,8 @@ Vowels in Karachay-Balkar: а, е, и, й, о, у, ъ, ы, ь, э, ю, ё
 Consonants in Karachay-Balkar: б, г, д, ж, з, к, л, м, н, п, р, с, т, ф, х, ч, ш, я
 
 Processing language: Krio (kri)
-Vowels in Krio: a, e, i, o, u, ɔ, ɛ
-Consonants in Krio: b, c, d, f, g, h, j, k, l, m, n, p, r, s, t, v, w, y, z
+Vowels in Krio: a, e, h, i, o, u, ɔ, ɛ
+Consonants in Krio: b, c, d, f, g, j, k, l, m, n, p, r, s, t, v, w, y, z
 
 Processing language: Kinaray-A (krj)
 Vowels in Kinaray-A: a, e, i, o, u
@@ -932,8 +932,8 @@ Vowels in Kuman: a, e, i, o, u
 Consonants in Kuman: b, d, f, g, h, j, k, l, m, n, p, r, s, t, v, w, y
 
 Processing language: Kumyk (kum)
-Vowels in Kumyk: а, е, и, й, о, у, ъ, ы, ь, э, ю, ё
-Consonants in Kumyk: б, в, г, д, ж, з, к, л, м, н, п, р, с, т, ф, х, ч, ш, я
+Vowels in Kumyk: а, е, и, й, о, у, ъ, ы, ь, э, ю, я, ё
+Consonants in Kumyk: б, в, г, д, ж, з, к, л, м, н, п, р, с, т, ф, х, ч, ш
 
 Processing language: Kusaal (kus)
 Vowels in Kusaal: a, e, i, o, u, å
@@ -941,7 +941,7 @@ Consonants in Kusaal: b, d, f, g, h, j, k, l, m, n, p, r, s, t, v, w, y, z
 
 Processing language: Kwara'ae (kwf)
 Vowels in Kwara'ae: a, e, i, o, u, y
-Consonants in Kwara'ae: b, d, f, g, h, j, k, l, m, n, p, r, s, t, v, w
+Consonants in Kwara'ae: b, c, d, f, g, h, j, k, l, m, n, p, r, s, t, v, w
 
 Processing language: Awa-Cuaiquer (kwi)
 Vowels in Awa-Cuaiquer: a, e, i, o, u, á, ã, é, í, ó, ú, ĩ, ɨ
@@ -988,8 +988,8 @@ Vowels in Nomaande: a, e, i, o, u, ɔ, ɛ
 Consonants in Nomaande: b, c, d, f, h, j, k, l, m, n, s, t, w, y
 
 Processing language: Lahu Shi (lhu)
-Vowels in Lahu Shi: a, e, i, o, u
-Consonants in Lahu Shi: b, c, d, f, g, h, j, k, l, m, n, p, s, t, v, w, y
+Vowels in Lahu Shi: a, e, i, o, u, w
+Consonants in Lahu Shi: b, c, d, f, g, h, j, k, l, m, n, p, s, t, v, y
 
 Processing language: West-Central Limba (lia)
 Vowels in West-Central Limba: a, e, i, o, u, ɔ, ɛ
@@ -1012,8 +1012,8 @@ Vowels in Luwo: a, e, h, i, o, u
 Consonants in Luwo: b, c, d, g, j, k, l, m, n, p, r, t, w, y
 
 Processing language: San Jerónimo Tecóatl Mazatec (maa)
-Vowels in San Jerónimo Tecóatl Mazatec: a, e, i, o, u, à, á, è, é, ì, í, ò, ó, ú
-Consonants in San Jerónimo Tecóatl Mazatec: b, c, d, f, g, h, j, k, l, m, n, p, q, r, s, t, v, x, y, z, ñ
+Vowels in San Jerónimo Tecóatl Mazatec: a, e, i, o, à, á, è, é, ì, í, ò, ó, ú
+Consonants in San Jerónimo Tecóatl Mazatec: b, c, d, f, g, h, j, k, l, m, n, p, q, r, s, t, u, v, x, y, z, ñ
 
 Processing language: Madurese (mad)
 Vowels in Madurese: a, e, i, o, u
@@ -1024,16 +1024,16 @@ Vowels in Makasar: a, e, i, o, u
 Consonants in Makasar: b, c, d, f, g, h, j, k, l, m, n, p, r, s, t, w, y, z
 
 Processing language: Mam (mam)
-Vowels in Mam: a, e, i, o, u, á, é, í, ó, ú
-Consonants in Mam: b, c, d, f, g, h, j, k, l, m, n, p, q, r, s, t, v, w, x, y, z, ñ
+Vowels in Mam: a, e, i, o, t, u, á, é, í, ó, ú
+Consonants in Mam: b, c, d, f, g, h, j, k, l, m, n, p, q, r, s, v, w, x, y, z, ñ
 
 Processing language: Mampruli (maw)
-Vowels in Mampruli: a, i, u, ɛ, ↄ
-Consonants in Mampruli: b, d, e, f, g, h, k, l, m, n, o, p, r, s, t, v, w, y, z
+Vowels in Mampruli: a, i, o, u, ɛ, ↄ
+Consonants in Mampruli: b, d, e, f, g, h, k, l, m, n, p, r, s, t, v, w, y, z
 
 Processing language: Central Mazahua (maz)
-Vowels in Central Mazahua: b, c, d, f, g, h, j, k, l, m, n, p, q, r, s, t, v, x, y, z, í, ñ
-Consonants in Central Mazahua: a, e, i, o, u, á, ã, ä, é, ë, ó, õ, ö, ú, ü, ĩ, ũ, ẽ
+Vowels in Central Mazahua: a, e, i, o, u, á, ã, ä, é, ë, í, ó, õ, ö, ú, ü, ĩ, ũ, ẽ
+Consonants in Central Mazahua: b, c, d, f, g, h, j, k, l, m, n, p, q, r, s, t, v, x, y, z, ñ
 
 Processing language: Western Bukidnon Manobo (mbb)
 Vowels in Western Bukidnon Manobo: a, e, i, u, à, è, ì, ù
@@ -1056,8 +1056,8 @@ Vowels in Mambila: a, e, i, o, u, ɔ
 Consonants in Mambila: b, c, d, f, g, h, j, k, l, m, n, p, r, s, t, v, w, y
 
 Processing language: Mada (Nigeria) (mda)
-Vowels in Mada (Nigeria): a, e, i, o, u, à, â, è, é, ê, ì, î, ò, ô, ù, û, ā, ē, ō, ɔ, ə, ɛ
-Consonants in Mada (Nigeria): b, c, d, f, g, h, j, k, l, m, n, p, r, s, t, v, w, y, z
+Vowels in Mada (Nigeria): a, e, i, n, o, u, à, â, è, é, ê, ì, î, ò, ô, ù, û, ā, ē, ō, ɔ, ə, ɛ
+Consonants in Mada (Nigeria): b, c, d, f, g, h, j, k, l, m, p, r, s, t, v, w, y, z
 
 Processing language: Mendankwe-Nkwen (men)
 Vowels in Mendankwe-Nkwen: a, e, i, o, u, ɔ, ɛ
@@ -1088,16 +1088,16 @@ Vowels in Lhaovo: a, e, i, o, u
 Consonants in Lhaovo: b, c, d, f, g, h, j, k, l, m, n, p, q, r, s, t, v, w, x, y, z
 
 Processing language: Ocotepec Mixtec (mie)
-Vowels in Ocotepec Mixtec: b, c, d, f, g, h, j, k, l, m, n, p, q, r, s, t, v, x, y, z, ñ
-Consonants in Ocotepec Mixtec: a, e, i, o, u, á, é, í, ó, ú, ā, ē, ō
+Vowels in Ocotepec Mixtec: a, e, i, n, o, u, á, é, í, ñ, ó, ú, ā, ē, ō
+Consonants in Ocotepec Mixtec: b, c, d, f, g, h, j, k, l, m, p, q, r, s, t, v, x, y, z
 
 Processing language: Mofu-Gudur (mif)
 Vowels in Mofu-Gudur: a, e, i, u, ə
 Consonants in Mofu-Gudur: b, c, d, f, g, h, j, k, l, m, n, p, r, s, t, v, w, y, z
 
 Processing language: Peñoles Mixtec (mil)
-Vowels in Peñoles Mixtec: b, c, d, f, g, h, j, l, m, n, p, q, r, s, t, v, x, y, z, ñ
-Consonants in Peñoles Mixtec: a, e, i, o, u, à, á, è, é, ì, í, ò, ó, ù, ú, ü, ě, ǎ, ǐ, ǒ, ǔ, ɨ
+Vowels in Peñoles Mixtec: a, e, i, n, o, u, à, á, è, é, ì, í, ñ, ò, ó, ù, ú, ü, ě, ǎ, ǐ, ǒ, ǔ, ɨ
+Consonants in Peñoles Mixtec: b, c, d, f, g, h, j, l, m, p, q, r, s, t, v, x, y, z
 
 Processing language: Minangkabau (min)
 Vowels in Minangkabau: a, e, i, o, u
@@ -1108,8 +1108,8 @@ Vowels in Isthmus Mixe: a, e, i, o, u, á, ä, é, í, ó, ø, ú, ü
 Consonants in Isthmus Mixe: b, c, d, f, g, h, j, l, m, n, p, q, r, s, t, v, w, x, y, z, ñ
 
 Processing language: Coatzospan Mixtec (miz)
-Vowels in Coatzospan Mixtec: b, c, d, f, g, h, j, k, l, m, n, p, q, r, s, t, v, x, y, z, ñ
-Consonants in Coatzospan Mixtec: a, e, i, o, u, á, â, é, ê, í, î, ó, ô, ú, û, ā, ē, ō, ɨ
+Vowels in Coatzospan Mixtec: a, e, i, o, u, á, â, é, ê, í, î, ó, ô, ú, û, ā, ē, ō, ɨ
+Consonants in Coatzospan Mixtec: b, c, d, f, g, h, j, k, l, m, n, p, q, r, s, t, v, x, y, z, ñ
 
 Processing language: Macedonian (mkd)
 Vowels in Macedonian: а, е, и, о, у, ѕ
@@ -1128,16 +1128,16 @@ Vowels in Bargam: a, e, i, o, u
 Consonants in Bargam: b, d, f, g, h, j, k, l, m, n, p, q, r, s, t, v, w, y, z
 
 Processing language: Southern Mam (mms)
-Vowels in Southern Mam: a, e, h, i, o, u, z
-Consonants in Southern Mam: b, c, d, j, k, l, m, n, p, q, r, s, t, w, x, y
+Vowels in Southern Mam: a, e, i, o, t, u, z
+Consonants in Southern Mam: b, c, d, h, j, k, l, m, n, p, q, r, s, w, x, y
 
 Processing language: Muna (mnb)
 Vowels in Muna: a, e, i, o, u
 Consonants in Muna: b, d, f, g, h, k, l, m, n, p, r, s, t, w, y, z
 
 Processing language: Mundani (mnf)
-Vowels in Mundani: a, e, i, o, u, ɔ, ə, ɨ
-Consonants in Mundani: b, c, d, f, g, h, j, k, l, m, n, p, s, t, v, w, y, z
+Vowels in Mundani: a, e, h, i, o, u, ɔ, ə, ɨ
+Consonants in Mundani: b, c, d, f, g, j, k, l, m, n, p, s, t, v, w, y, z
 
 Processing language: Mongondow (mog)
 Vowels in Mongondow: a, e, i, o, u, á, é, í, ó, ú
@@ -1160,8 +1160,8 @@ Vowels in Mbuko: a, e, i, o, u, œ, ə
 Consonants in Mbuko: b, c, d, f, g, h, j, k, l, m, n, p, r, s, t, v, w, y, z
 
 Processing language: Māori (mri)
-Vowels in Māori: a, e, i, o, u
-Consonants in Māori: g, h, k, m, n, p, r, t, w
+Vowels in Māori: a, e, g, i, o, u
+Consonants in Māori: h, k, m, n, p, r, t, w
 
 Processing language: Aruamu (msy)
 Vowels in Aruamu: a, e, i, o, u, ɨ
@@ -1172,28 +1172,28 @@ Vowels in Cotabato Manobo: a, e, i, o, u
 Consonants in Cotabato Manobo: b, d, g, h, k, l, m, n, p, s, t, w, y
 
 Processing language: Mündü (muh)
-Vowels in Mündü: a, e, i, o, u
-Consonants in Mündü: b, c, d, f, g, h, j, k, l, m, n, p, r, s, t, v, w, y, z
+Vowels in Mündü: a, e, h, i, o, u
+Consonants in Mündü: b, c, d, f, g, j, k, l, m, n, p, r, s, t, v, w, y, z
 
 Processing language: Murle (mur)
 Vowels in Murle: a, e, i, o, u, á, ã, ɔ, ɛ
 Consonants in Murle: b, c, d, g, j, k, l, m, n, p, r, s, t, v, w, y, z
 
 Processing language: Central Huasteca Nahuatl (mvc)
-Vowels in Central Huasteca Nahuatl: a, e, h, i, o, u, á, é, í, ó, ú
-Consonants in Central Huasteca Nahuatl: b, c, d, f, g, j, k, l, m, n, p, q, r, s, t, v, w, x, y, z
+Vowels in Central Huasteca Nahuatl: a, e, i, o, t, u, z, á, é, í, ó, ú
+Consonants in Central Huasteca Nahuatl: b, c, d, f, g, h, j, k, l, m, n, p, q, r, s, v, w, x, y
 
 Processing language: Miso Mixtec (mvj)
-Vowels in Miso Mixtec: a, e, i, o, u, á, é, í, ó, ú
-Consonants in Miso Mixtec: b, c, d, f, g, h, j, k, l, m, n, p, q, r, s, t, v, w, x, y, z, ñ
+Vowels in Miso Mixtec: a, e, i, o, t, u, á, é, í, ó, ú
+Consonants in Miso Mixtec: b, c, d, f, g, h, j, k, l, m, n, p, q, r, s, v, w, x, y, z, ñ
 
 Processing language: Duri (mvp)
 Vowels in Duri: a, e, i, o, u
 Consonants in Duri: b, c, d, f, g, h, j, k, l, m, n, p, r, s, t, w, y, z
 
 Processing language: Mün Chin (mwq)
-Vowels in Mün Chin: a, e, i, o, u, ä, ü
-Consonants in Mün Chin: b, c, d, f, g, h, j, k, l, m, n, p, r, s, t, v, w, x, y, z
+Vowels in Mün Chin: a, e, i, o, u, y, ä, ü
+Consonants in Mün Chin: b, c, d, f, g, h, j, k, l, m, n, p, r, s, t, v, w, x, z
 
 Processing language: Mentawai (mwv)
 Vowels in Mentawai: a, e, i, o, u
@@ -1216,12 +1216,12 @@ Vowels in Mamara Senoufo: a, e, i, o, u, à, á, è, é, ì, í, ò, ù, ɔ, ɛ
 Consonants in Mamara Senoufo: b, c, d, f, g, h, j, k, l, m, n, p, r, s, t, v, w, x, y, z
 
 Processing language: Santa María Zacatepec Mixtec (mza)
-Vowels in Santa María Zacatepec Mixtec: a, e, h, i, o, u, á, é, ë, í, ó
+Vowels in Santa María Zacatepec Mixtec: a, e, h, i, o, u, á, é, ë, í, ó, ú
 Consonants in Santa María Zacatepec Mixtec: b, c, d, f, g, j, k, l, m, n, p, q, r, s, t, v, w, x, y, z
 
 Processing language: Nigeria Mambila (mzk)
-Vowels in Nigeria Mambila: a, e, i, o, u, à, á, è, é, ì, í, ò, ó, ù, ú
-Consonants in Nigeria Mambila: b, c, d, f, g, h, j, k, l, m, n, p, r, s, t, v, w, x, y, z
+Vowels in Nigeria Mambila: a, c, e, i, o, u, à, á, è, é, ì, í, ò, ó, ù, ú
+Consonants in Nigeria Mambila: b, d, f, g, h, j, k, l, m, n, p, r, s, t, v, w, x, y, z
 
 Processing language: Mumuye (mzm)
 Vowels in Mumuye: a, e, i, o, u, à, ã, è, ì, ò, ù, ũ, ǎ, ɔ, ɛ
@@ -1234,6 +1234,10 @@ Consonants in Deg: b, d, f, g, h, j, k, l, m, n, p, r, s, t, v, w, y
 Processing language: Nahuatl languages (nah)
 Vowels in Nahuatl languages: a, e, i, o, á, é, í, ó, ú
 Consonants in Nahuatl languages: b, c, d, f, g, h, j, l, m, n, p, q, r, s, t, u, v, x, y, z, ñ
+
+Processing language: Min Nan Chinese (nan)
+Vowels in Min Nan Chinese: a, e, h, i, o, u
+Consonants in Min Nan Chinese: b, c, g, j, k, l, m, n, p, s, t
 
 Processing language: Naasioi (nas)
 Vowels in Naasioi: a, e, g, i, o, u
@@ -1256,12 +1260,12 @@ Vowels in North Ndebele: a, e, i, o, u
 Consonants in North Ndebele: b, c, d, f, g, h, j, k, l, m, n, p, q, r, s, t, v, w, x, y, z
 
 Processing language: Ndogo (ndz)
-Vowels in Ndogo: b, c, d, f, g, j, k, l, m, n, p, r, s, t, v, w, y, z
-Consonants in Ndogo: a, e, i, o, u, à, á, â, è, é, ê, ì, í, î, ò, ó, ô, ù, ú, û
+Vowels in Ndogo: a, d, e, i, n, o, u, à, á, â, è, é, ê, ì, í, î, ò, ó, ô, ù, ú, û
+Consonants in Ndogo: b, c, f, g, j, k, l, m, p, r, s, t, v, w, y, z
 
 Processing language: Toura (Côte d'Ivoire) (neb)
-Vowels in Toura (Côte d'Ivoire): b, d, f, g, i, k, l, m, n, p, s, t, v, w, y, z, ì, í, î, ʋ
-Consonants in Toura (Côte d'Ivoire): a, e, h, o, u, à, á, â, è, é, ê, ò, ó, ù, ú, ɔ, ɛ, ɩ
+Vowels in Toura (Côte d'Ivoire): a, e, h, i, o, u, à, á, â, è, é, ê, ì, í, î, ò, ó, ù, ú, ɔ, ɛ, ɩ, ʋ
+Consonants in Toura (Côte d'Ivoire): b, d, f, g, k, l, m, n, p, s, t, v, w, y, z
 
 Processing language: Nafaanra (nfr)
 Vowels in Nafaanra: a, e, i, o, u, ɛ, ↄ
@@ -1288,8 +1292,8 @@ Vowels in Western Huasteca Nahuatl: a, e, i, o, á, é, í, ó
 Consonants in Western Huasteca Nahuatl: b, c, d, f, g, h, j, k, l, m, n, p, q, r, s, t, u, v, x, y, z, ú
 
 Processing language: Northern Oaxaca Nahuatl (nhy)
-Vowels in Northern Oaxaca Nahuatl: a, e, i, o, u, á, é, í, ó, ú
-Consonants in Northern Oaxaca Nahuatl: b, c, d, f, g, h, j, k, l, m, n, p, q, r, s, t, v, w, x, y, z, ñ
+Vowels in Northern Oaxaca Nahuatl: a, e, i, o, á, é, í, ó, ú
+Consonants in Northern Oaxaca Nahuatl: b, c, d, f, g, h, j, k, l, m, n, p, q, r, s, t, u, v, w, x, y, z, ñ
 
 Processing language: Nias (nia)
 Vowels in Nias: a, e, i, o, u, ö
@@ -1360,8 +1364,8 @@ Vowels in Oksapmin: a, e, i, o, u
 Consonants in Oksapmin: b, d, g, h, j, k, m, n, p, r, s, t, w, y
 
 Processing language: Ossetian (oss)
-Vowels in Ossetian: а, е, и, й, о, у, ъ, ы, э, ӕ
-Consonants in Ossetian: б, в, г, д, ж, з, к, л, м, н, п, р, с, т, ф, х, ц, ч
+Vowels in Ossetian: а, е, и, й, о, ъ, ы, э, ӕ
+Consonants in Ossetian: б, в, г, д, ж, з, к, л, м, н, п, р, с, т, у, ф, х, ц, ч
 
 Processing language: Mezquital Otomi (ote)
 Vowels in Mezquital Otomi: a, e, i, o, u, á, ë, ö, ú
@@ -1373,31 +1377,31 @@ Consonants in Querétaro Otomi: b, d, f, g, h, j, k, l, m, n, p, r, s, t, w, x, 
 
 Processing language: Koonzime (ozm)
 Vowels in Koonzime: a, e, i, o, u, w, ø, œ, ɑ, ɔ, ɛ, ɨ, ʉ
-Consonants in Koonzime: b, c, d, g, h, j, k, l, m, n, p, r, s, t, v, x, y, z
+Consonants in Koonzime: b, c, d, g, h, j, k, l, m, n, p, q, r, s, t, v, x, y, z
 
 Processing language: Parecís (pab)
-Vowels in Parecís: a, e, i, o, á, â, ã, é, í, ó, ô, ú
+Vowels in Parecís: a, e, i, o, á, â, ã, é, ê, í, ó, ô, ú
 Consonants in Parecís: b, c, d, f, g, h, j, k, l, m, n, p, q, r, s, t, u, v, w, x, y, z
 
 Processing language: Paumarí (pad)
-Vowels in Paumarí: a, e, i, o, á, â, ã, é, ê, í, î, ó, ô
-Consonants in Paumarí: b, c, d, f, g, h, j, k, l, m, n, p, q, r, s, t, u, v, x, z
+Vowels in Paumarí: a, e, i, o, u, á, â, ã, é, ê, í, î, ó, ô, ú
+Consonants in Paumarí: b, c, d, f, g, h, j, k, l, m, n, p, q, r, s, t, v, x, z
 
 Processing language: Pangasinan (pag)
 Vowels in Pangasinan: a, e, i, o, u
 Consonants in Pangasinan: b, c, d, f, g, h, j, k, l, m, n, p, r, s, t, v, w, x, y, z
 
 Processing language: Tenango Otomi (pah)
-Vowels in Tenango Otomi: a, e, o, u, w, y, á, â, ã, é, ê, ó, ô, õ, ú, ĩ, ũ, ẽ
-Consonants in Tenango Otomi: b, c, d, f, g, h, i, j, k, l, m, n, p, q, r, s, t, v, x, z, í
+Vowels in Tenango Otomi: a, e, i, o, u, w, y, á, â, ã, é, ê, í, ó, ô, õ, ú, ĩ, ũ, ẽ
+Consonants in Tenango Otomi: b, c, d, f, g, h, j, k, l, m, n, p, q, r, s, t, v, x, z
 
 Processing language: Pampanga (pam)
 Vowels in Pampanga: a, e, i, o, u
 Consonants in Pampanga: b, c, d, f, g, h, j, k, l, m, n, p, q, r, s, t, v, w, x, y, z
 
 Processing language: Northern Paiute (pao)
-Vowels in Northern Paiute: a, e, i, o, u
-Consonants in Northern Paiute: b, c, d, f, g, h, j, k, l, m, n, p, q, r, s, t, v, w, x, y, z
+Vowels in Northern Paiute: a, e, i, u
+Consonants in Northern Paiute: b, c, d, f, g, h, j, k, l, m, n, o, p, q, r, s, t, v, w, x, y, z
 
 Processing language: Páez (pbb)
 Vowels in Páez: a, e, i, o, u, á, ã, é, í, ó, ĩ, ũ, ẽ
@@ -1468,12 +1472,12 @@ Vowels in South Bolivian Quechua: a, e, i, o, u, á, é, í, ó, ú
 Consonants in South Bolivian Quechua: b, c, d, f, g, h, j, k, l, m, n, p, q, r, s, t, v, w, x, y, z, ñ
 
 Processing language: San Juan Sacatepéquez Kaqchikel (quj)
-Vowels in San Juan Sacatepéquez Kaqchikel: a, e, i, o, u, á, é, í, ó, ú
-Consonants in San Juan Sacatepéquez Kaqchikel: b, c, d, f, g, h, j, k, l, m, n, p, q, r, s, t, v, w, x, y, z
+Vowels in San Juan Sacatepéquez Kaqchikel: a, e, h, i, o, u, z, á, é, í, ó, ú
+Consonants in San Juan Sacatepéquez Kaqchikel: b, c, d, f, g, j, k, l, m, n, p, q, r, s, t, v, w, x, y
 
 Processing language: North Bolivian Quechua (qul)
-Vowels in North Bolivian Quechua: a, e, i, o, u, á, ä, é, í, ï, ó, ú
-Consonants in North Bolivian Quechua: b, c, d, f, g, h, j, k, l, m, n, p, q, r, s, t, v, w, x, y, z, ñ
+Vowels in North Bolivian Quechua: a, e, i, u, á, ä, é, í, ï, ú
+Consonants in North Bolivian Quechua: b, c, d, f, g, h, j, k, l, m, n, o, p, q, r, s, t, v, w, x, y, z, ñ, ó
 
 Processing language: Southern Pastaza Quechua (qup)
 Vowels in Southern Pastaza Quechua: a, e, i, o, u, á, é, í, ó, ú
@@ -1504,8 +1508,8 @@ Vowels in Margos-Yarowilca-Lauricocha Quechua: a, e, i, o, u, á, ä, é, ë, í
 Consonants in Margos-Yarowilca-Lauricocha Quechua: b, c, d, f, g, h, j, l, m, n, p, q, r, s, t, v, w, x, y, z, ñ
 
 Processing language: San Martín Quechua (qvs)
-Vowels in San Martín Quechua: a, e, i, o, u, á, í
-Consonants in San Martín Quechua: b, c, d, f, g, h, j, k, l, m, n, p, r, s, t, v, w, x, y, ñ
+Vowels in San Martín Quechua: a, i, o, u, á, í
+Consonants in San Martín Quechua: b, c, d, e, f, g, h, j, k, l, m, n, p, r, s, t, v, w, x, y, ñ
 
 Processing language: Huaylla Wanca Quechua (qvw)
 Vowels in Huaylla Wanca Quechua: a, e, i, o, u, á, ä, é, ë, í, ï, ó, ú, ü
@@ -1632,16 +1636,16 @@ Vowels in Supyire Senoufo: a, e, i, o, u, à, á, â, è, é, ê, ì, í, î, ò
 Consonants in Supyire Senoufo: b, c, d, f, g, h, j, k, l, m, n, p, r, s, t, v, w, y, z
 
 Processing language: Sabaot (spy)
-Vowels in Sabaot: b, c, f, k, l, m, n, r, s, t, w, y
-Consonants in Sabaot: a, e, g, i, o, u, ā, ē, ō
+Vowels in Sabaot: a, e, g, i, k, o, u, ā, ē, ō
+Consonants in Sabaot: b, c, f, h, l, m, n, r, s, t, w, y
 
 Processing language: Albanian (sqi)
 Vowels in Albanian: a, e, i, o, u, y, é, ë
 Consonants in Albanian: b, c, d, f, g, h, j, k, l, m, n, p, q, r, s, t, v, x, z
 
 Processing language: Siriano (sri)
-Vowels in Siriano: a, e, i, o, r, u, á, ã, é, í, ó, õ, ú, ü, ʉ
-Consonants in Siriano: b, c, d, f, g, h, j, k, l, m, n, p, q, s, t, v, w, x, y, z, ñ
+Vowels in Siriano: a, e, i, o, r, u, x, á, ã, é, í, ó, õ, ú, ü, ʉ
+Consonants in Siriano: b, c, d, f, g, h, j, k, l, m, n, p, q, s, t, v, w, y, z, ñ
 
 Processing language: Saramaccan (srm)
 Vowels in Saramaccan: a, e, i, o, u, ë, ö, ú
@@ -1696,12 +1700,12 @@ Vowels in Swahili (macrolanguage): a, e, i, o, u
 Consonants in Swahili (macrolanguage): b, c, d, f, g, h, j, k, l, m, n, p, r, s, t, v, w, y, z
 
 Processing language: Tabassaran (tab)
-Vowels in Tabassaran: а, е, и, й, о, у, э, ю, я, і
-Consonants in Tabassaran: б, в, г, д, ж, з, к, л, м, н, п, р, с, т, ф, х, ц, ч, ш, ъ, ь
+Vowels in Tabassaran: а, е, и, й, о, у, э, ю, я
+Consonants in Tabassaran: б, в, г, д, ж, з, к, л, м, н, п, р, с, т, ф, х, ц, ч, ш, ъ, ь, і
 
 Processing language: Lowland Tarahumara (tac)
-Vowels in Lowland Tarahumara: a, e, h, i, o, u, á, é, í, ó, ú
-Consonants in Lowland Tarahumara: b, c, g, j, k, l, m, n, p, r, s, t, w, y
+Vowels in Lowland Tarahumara: a, e, i, o, u, á, é, í, ó, ú
+Consonants in Lowland Tarahumara: b, c, g, h, j, k, l, m, n, p, r, s, t, w, y
 
 Processing language: Tamasheq (taq)
 Vowels in Tamasheq: a, e, i, o, u, ǝ
@@ -1720,8 +1724,8 @@ Vowels in Tabaru: a, e, i, o, u
 Consonants in Tabaru: b, c, d, f, g, h, j, k, l, m, n, p, r, s, t, w, y, z
 
 Processing language: Ticuna (tca)
-Vowels in Ticuna: a, e, h, i, o, u, á, ã, é, í, ó, õ, ú, ü, ĩ, ũ, ẽ
-Consonants in Ticuna: b, c, d, f, g, k, l, m, n, p, q, r, s, t, w, x, y, z, ñ
+Vowels in Ticuna: a, e, i, o, u, á, ã, é, í, ó, õ, ú, ü, ĩ, ũ, ẽ
+Consonants in Ticuna: b, c, d, f, g, h, k, l, m, n, p, q, r, s, t, w, x, y, z, ñ
 
 Processing language: Datooga (tcc)
 Vowels in Datooga: a, c, e, i, o, u
@@ -1736,7 +1740,7 @@ Vowels in Timne: a, e, g, i, o, u, ǝ, ȧ, ɔ, ə, ɛ
 Consonants in Timne: b, c, d, f, h, k, l, m, n, p, r, s, t, w, y
 
 Processing language: Teribe (tfr)
-Vowels in Teribe: a, e, i, o, u, á, ã, ä, è, é, ê, ë, í, î, ò, ó, õ, ö, ú, û
+Vowels in Teribe: a, e, i, o, u, à, á, ã, ä, è, é, ê, ë, í, î, ò, ó, õ, ö, ú, û
 Consonants in Teribe: b, c, d, f, g, h, j, k, l, m, n, p, q, r, s, t, v, w, x, y, z, ð
 
 Processing language: Tagalog (tgl)
@@ -1776,12 +1780,12 @@ Vowels in Tlachichilco Tepehua: a, e, i, o, u, á, é, í, ó, ú
 Consonants in Tlachichilco Tepehua: b, c, d, f, g, h, j, k, l, m, n, p, q, r, s, t, v, x, y, z
 
 Processing language: Tektiteko (ttc)
-Vowels in Tektiteko: a, e, h, i, o, u, z, á, é, í, ó, ú
-Consonants in Tektiteko: b, c, d, f, g, j, k, l, m, n, p, q, r, s, t, w, x, y
+Vowels in Tektiteko: a, e, h, i, o, u, á, é, í, ó, ú
+Consonants in Tektiteko: b, c, d, f, g, j, k, l, m, n, p, q, r, s, t, w, x, y, z
 
 Processing language: Tupuri (tue)
-Vowels in Tupuri: a, e, i, o, u, á, ã, é, í, ó, õ, ú, ĩ, ũ, ẽ
-Consonants in Tupuri: b, c, d, f, g, h, j, l, m, n, p, q, r, s, t, v, w, x, y, z, ñ
+Vowels in Tupuri: a, e, i, o, r, u, á, ã, é, í, ó, õ, ú, ĩ, ũ, ẽ
+Consonants in Tupuri: b, c, d, f, g, h, j, l, m, n, p, q, s, t, v, w, x, y, z, ñ
 
 Processing language: Central Tunebo (tuf)
 Vowels in Central Tunebo: a, e, i, o, u, á, é, í, ó, ú
@@ -1792,8 +1796,8 @@ Vowels in Turkmen: a, e, i, o, u, y, ä, ö, ü
 Consonants in Turkmen: b, d, f, g, h, j, k, l, m, n, p, r, s, t, w, z
 
 Processing language: Tucano (tuo)
-Vowels in Tucano: a, b, c, d, f, g, h, j, k, l, m, n, p, q, r, s, t, v, w, y, z, á, â, ã
-Consonants in Tucano: e, i, o, u, é, ê, í, î, ó, ô, õ, ú, û, ĩ, ũ, ɨ, ẽ
+Vowels in Tucano: a, e, i, o, r, u, á, â, ã, é, ê, í, î, ó, ô, õ, ú, û, ĩ, ũ, ɨ, ẽ
+Consonants in Tucano: b, c, d, f, g, h, j, k, l, m, n, p, q, s, t, v, w, y, z
 
 Processing language: Termanu (twu)
 Vowels in Termanu: a, e, i, o, u
@@ -1808,8 +1812,8 @@ Vowels in Tuvinian: a, а, е, и, й, о, у, ы, ь, ё, ү, ө
 Consonants in Tuvinian: б, в, г, д, ж, з, к, л, м, н, п, р, с, т, ф, х, ц, ч, ш, ъ, э, ю, я, ң
 
 Processing language: Tz'utujil (tzj)
-Vowels in Tz'utujil: a, e, h, i, o, u, á, é, í, ó, ú
-Consonants in Tz'utujil: b, c, d, f, g, j, k, l, m, n, p, q, r, s, t, v, w, x, y, z, ñ
+Vowels in Tz'utujil: a, e, h, i, o, u, z, á, é, í, ó, ú
+Consonants in Tz'utujil: b, c, d, f, g, j, k, l, m, n, p, q, r, s, t, v, w, x, y, ñ
 
 Processing language: Tzotzil (tzo)
 Vowels in Tzotzil: a, e, h, i, o, u, á, é, í, ó, ú
@@ -1840,8 +1844,8 @@ Vowels in Orya: a, e, i, o, u, ë, ï
 Consonants in Orya: b, c, d, f, g, h, j, k, l, m, n, p, r, s, t, v, w, y, z
 
 Processing language: Uspanteco (usp)
-Vowels in Uspanteco: a, e, h, i, o, u, á, é, í, ó, ú
-Consonants in Uspanteco: b, c, d, f, g, j, k, l, m, n, p, q, r, s, t, v, w, x, y, z
+Vowels in Uspanteco: a, e, h, i, o, u, z, á, é, í, ó, ú
+Consonants in Uspanteco: b, c, d, f, g, j, k, l, m, n, p, q, r, s, t, v, w, x, y
 
 Processing language: Uzbek (uzb)
 Vowels in Uzbek: а, е, и, й, о, у, ь, э, ю, я, ё, ў
@@ -1856,8 +1860,8 @@ Vowels in Vagla: a, c, e, i, o, u, à, á, é, í, ú, ɔ, ɛ
 Consonants in Vagla: b, d, f, g, h, j, k, l, m, n, p, r, s, t, v, w, y, z
 
 Processing language: Vietnamese (vie)
-Vowels in Vietnamese: b, c, d, g, h, j, k, l, m, n, p, q, r, s, t, v, x
-Consonants in Vietnamese: a, e, i, o, u, y, à, á, â, ã, è, é, ê, ì, í, ò, ó, ô, õ, ù, ú, ĩ, ũ, ơ, ư, ạ, ả, ấ, ầ, ậ, ẽ, ế, ề, ể, ệ, ỏ, ố, ồ, ộ, ớ, ờ, ở, ỡ, ợ, ủ
+Vowels in Vietnamese: a, e, h, i, n, o, u, y, à, á, â, ã, è, é, ê, ì, í, ò, ó, ô, õ, ù, ú, ĩ, ũ, ơ, ư, ạ, ả, ấ, ầ, ậ, ẽ, ế, ề, ể, ệ, ỏ, ố, ồ, ộ, ớ, ờ, ở, ỡ, ợ, ủ
+Consonants in Vietnamese: b, c, d, g, j, k, l, m, p, q, r, s, t, v, x
 
 Processing language: Iduna (viv)
 Vowels in Iduna: a, e, i, o, u
@@ -1868,8 +1872,8 @@ Vowels in Ayautla Mazatec: a, e, i, o, u, á, é, í, ó, ú
 Consonants in Ayautla Mazatec: b, c, d, f, g, h, j, k, l, m, n, p, q, r, s, t, v, x, y, z, ñ
 
 Processing language: Wunai Bunu (vun)
-Vowels in Wunai Bunu: a, e, o, u
-Consonants in Wunai Bunu: b, c, d, f, g, h, i, j, k, l, m, n, p, r, s, t, v, w, y, z
+Vowels in Wunai Bunu: a, e, i, o, u
+Consonants in Wunai Bunu: b, c, d, f, g, h, j, k, l, m, n, p, r, s, t, v, w, y, z
 
 Processing language: Wolaytta (wal)
 Vowels in Wolaytta: a, e, i, o, u
@@ -1884,16 +1888,16 @@ Vowels in Wayana: a, e, i, o, u, ë, ï
 Consonants in Wayana: h, j, k, l, m, n, p, s, t, w
 
 Processing language: Sorbian languages (wen)
-Vowels in Sorbian languages: a, e, i, o, s, u, y, á, é, í, ó, ú, ü, ě
-Consonants in Sorbian languages: b, c, d, f, g, h, j, k, l, m, n, p, r, t, v, z
+Vowels in Sorbian languages: a, e, i, o, u, y, á, é, í, ó, ú, ü, ě
+Consonants in Sorbian languages: b, c, d, f, g, h, j, k, l, m, n, p, r, s, t, v, z
 
 Processing language: Wè Northern (wob)
 Vowels in Wè Northern: a, e, i, o, u, ɔ, ɛ, ɩ, ʋ
 Consonants in Wè Northern: b, c, d, f, g, j, k, l, m, n, p, r, s, t, w, y
 
 Processing language: Kalmyk (xal)
-Vowels in Kalmyk: а, е, и, й, о, у, ы, ь, э, ю, я, ё, ѳ, ң, ү, ә
-Consonants in Kalmyk: б, в, г, д, з, к, л, м, н, п, р, с, т, ф, х, ц, ч, ш, җ, һ
+Vowels in Kalmyk: б, в, г, д, з, й, к, л, м, н, п, р, с, т, х, ц, ч, ш, җ, ң, һ
+Consonants in Kalmyk: а, е, и, о, у, ф, ъ, ы, ь, э, ю, я, ё, ѳ, ү, ә
 
 Processing language: Xavante (xav)
 Vowels in Xavante: a, e, i, o, u, y, â, ã, é, ô, õ
@@ -1912,8 +1916,8 @@ Vowels in Kasem: a, e, i, o, u, ɔ, ə, ɛ, ɩ, ʋ
 Consonants in Kasem: b, c, d, f, g, h, j, k, l, m, n, p, r, s, t, v, w, y, z
 
 Processing language: Sanumá (xsu)
-Vowels in Sanumá: a, e, i, o, u, á, â, ã, ä, é, í, ó, ô, õ, ö, ú, ĩ, ũ, ẽ
-Consonants in Sanumá: b, d, f, g, h, j, k, l, m, n, p, r, s, t, v, w
+Vowels in Sanumá: a, e, i, o, u, á, â, ã, ä, é, ê, í, ó, ô, õ, ö, ú, ĩ, ũ, ẽ
+Consonants in Sanumá: b, c, d, f, g, h, j, k, l, m, n, p, r, s, t, v, w
 
 Processing language: Diuxi-Tilantongo Mixtec (xtd)
 Vowels in Diuxi-Tilantongo Mixtec: a, e, i, o, u, á, é, í, ó, ú, ɨ
@@ -1936,8 +1940,8 @@ Vowels in Angguruk Yali: a, e, i, o, u
 Consonants in Angguruk Yali: b, d, f, g, h, j, k, l, m, n, p, r, s, t, w, y, z
 
 Processing language: Western Tlacolula Valley Zapotec (zab)
-Vowels in Western Tlacolula Valley Zapotec: a, e, h, i, o, u, y, á, é, í, ó, ú, ü, ɨ
-Consonants in Western Tlacolula Valley Zapotec: b, c, d, f, g, j, k, l, m, n, p, q, r, s, t, v, x, z
+Vowels in Western Tlacolula Valley Zapotec: a, e, i, o, u, y, á, é, í, ó, ú, ü, ɨ
+Consonants in Western Tlacolula Valley Zapotec: b, c, d, f, g, h, j, k, l, m, n, p, q, r, s, t, v, x, z
 
 Processing language: Ocotlán Zapotec (zac)
 Vowels in Ocotlán Zapotec: a, e, i, o, u, á, é, ë, í, ó, ú, ü
@@ -1964,16 +1968,16 @@ Vowels in Santo Domingo Albarradas Zapotec: a, e, i, o, u, á, é, ë, í, ó, �
 Consonants in Santo Domingo Albarradas Zapotec: b, c, d, f, g, h, j, k, l, m, n, p, q, r, s, t, v, w, x, y, z
 
 Processing language: Mitla Zapotec (zaw)
-Vowels in Mitla Zapotec: a, e, i, o, u, w, á, ä, é, í, ó, ú
-Consonants in Mitla Zapotec: b, c, d, f, g, h, j, k, l, m, n, p, q, r, s, t, v, x, y, z
+Vowels in Mitla Zapotec: a, e, i, o, u, á, ä, é, í, ó, ú
+Consonants in Mitla Zapotec: b, c, d, f, g, h, j, k, l, m, n, p, q, r, s, t, v, w, x, y, z
 
 Processing language: Mixtepec Zapotec (zpm)
 Vowels in Mixtepec Zapotec: a, e, i, o, u, á, é, ë, í, ó, ú, ü
 Consonants in Mixtepec Zapotec: b, c, d, f, g, h, j, l, m, n, p, q, r, s, t, v, w, x, y, z, ñ
 
 Processing language: Amatlán Zapotec (zpo)
-Vowels in Amatlán Zapotec: a, e, i, o, u, á, é, í, ó, ú
-Consonants in Amatlán Zapotec: b, c, d, f, g, h, j, k, l, m, n, p, q, r, s, t, v, w, x, y, z
+Vowels in Amatlán Zapotec: a, e, h, i, o, u, á, é, í, ó, ú
+Consonants in Amatlán Zapotec: b, c, d, f, g, j, k, l, m, n, p, q, r, s, t, v, w, x, y, z
 
 Processing language: Zoogocho Zapotec (zpq)
 Vowels in Zoogocho Zapotec: a, e, i, o, w, á, é, í, ó, ú
@@ -1984,7 +1988,7 @@ Vowels in Yalálag Zapotec: a, e, i, o, u, á, é, í, ó, ú
 Consonants in Yalálag Zapotec: b, c, d, f, g, h, j, k, l, m, n, p, q, r, s, t, v, w, x, y, z
 
 Processing language: Chichicapan Zapotec (zpv)
-Vowels in Chichicapan Zapotec: a, e, i, o, u, á, é, í, ó
+Vowels in Chichicapan Zapotec: a, e, i, o, u, á, é, í, ó, ú
 Consonants in Chichicapan Zapotec: b, c, d, f, g, h, j, l, m, n, p, q, r, s, t, v, w, x, y, z, ñ
 
 Processing language: Texmelucan Zapotec (zpz)
